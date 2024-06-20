@@ -11,9 +11,9 @@ Issue Tracker 사용 방법을 대략적인 Workflow와 함께 공유 / 제안 �
 **현재 해야 할 작업에 대해 이슈를 생성합니다.**\
 작업 단위는 이슈로 나누며, 각 이슈는 하나의 브랜치에 연결됩니다.
 
-- [Project](https://github.com/orgs/13teamProject/projects/1/views/1)의 테이블에서 이슈를 생성하면 템플릿을 선택할 수 있습니다.\
-Planit Issue Template을 선택해주세요.
-<img width="841" alt="image" src="https://github.com/13teamProject/13teamProject/assets/102004889/60d9fbaf-318b-452d-9aa2-07cab98c4e88">
+- [Project](https://github.com/orgs/13teamProject/projects/1/views/1)의 테이블에서 이슈를 생성하면 템플릿을 선택할 수 있습니다.
+![image](https://github.com/13teamProject/Planit/assets/102004889/07e055e7-8a4e-41ab-a1c6-bf26d0b8a3d6)
+
 
 <br>
 <br>
